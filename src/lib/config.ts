@@ -5,12 +5,12 @@ export const APP_NAME = "ActiveLaundry";
 
 // Full international format, no "+", no spaces (WhatsApp API requirement).
 // Example: Nigerian number 0803 123 4567 -> "2348031234567"
-export const WHATSAPP_NUMBER = "2349025347556";
+export const WHATSAPP_NUMBER = "2349136110554";
 
 export const BANK_DETAILS = {
-  bankName: "Moniepoint MFB",
-  accountNumber: "6391474104",
-  accountName: "Chibuike Wisdom Obiajulu",
+  bankName: "Access Bank",
+  accountNumber: "1896981123",
+  accountName: "David",
 };
 
 export const SERVICE_LINES = [
